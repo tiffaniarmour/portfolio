@@ -966,7 +966,9 @@ h2 {
 
   border-radius: 999px;
 
-  opacity: 0.7;
+  opacity: 0.5;
+
+  Z-INDEX:-2;
 }
 
 .technical-row > div {
