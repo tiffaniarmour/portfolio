@@ -2020,3 +2020,12 @@ h2 {
   }
 
 }
+
+/* Homepage name prominence: leave other section labels unchanged. */
+.hero .hero-primary > p:first-child {
+  font-size: clamp(1.65rem, 3.2vw, 2.6rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.15;
+  letter-spacing: 0.035em;
+  margin-bottom: 14px;
+}
